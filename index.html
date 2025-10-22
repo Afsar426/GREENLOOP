@@ -1,0 +1,2216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenLoop UI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+    <div class="phone-mockup">
+        <div class="status-bar">
+            <span class="time">2:19 pm</span>
+            <div class="status-icons">
+                <span class="material-icons">signal_cellular_alt</span>
+                <span class="material-icons">wifi</span>
+                <span class="material-icons">battery_full</span>
+            </div>
+        </div>
+
+        <!-- Splash Screen -->
+        <main id="splash-screen" class="screen active">
+            <header class="app-header">
+                <button class="back-btn" data-screen="onboarding-1">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>GreenLoop</h2>
+                <span></span>
+            </header>
+            <div class="splash-background">
+                <div class="floating-elements">
+                    <div class="floating-leaf leaf-1">🍃</div>
+                    <div class="floating-leaf leaf-2">🌿</div>
+                    <div class="floating-leaf leaf-3">🌱</div>
+                    <div class="floating-leaf leaf-4">🌾</div>
+                </div>
+            </div>
+            <div class="splash-content">
+                <div class="splash-logo">
+                    <div class="logo-container">
+                        <span class="material-icons logo-icon">eco</span>
+                        <div class="logo-ring"></div>
+                    </div>
+                    <h1 class="logo-text">GreenLoop</h1>
+                    <div class="logo-subtitle">Sustainable Living</div>
+                </div>
+                <p class="splash-tagline">Transform waste into growth, one step at a time</p>
+                <div class="splash-features">
+                    <div class="feature-item">
+                        <span class="material-icons">recycling</span>
+                        <span>Smart Tracking</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="material-icons">analytics</span>
+                        <span>AI Insights</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="material-icons">emoji_events</span>
+                        <span>Earn Rewards</span>
+                    </div>
+                </div>
+                <div class="loading-indicator">
+                    <div class="loading-dots">
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Onboarding Slides -->
+        <main id="onboarding-1" class="screen">
+            <header class="app-header">
+                <button class="back-btn" data-screen="splash-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Getting Started</h2>
+                <span></span>
+            </header>
+            <div class="onboarding-background">
+                <div class="onboarding-pattern pattern-1"></div>
+            </div>
+            <div class="onboarding-content">
+                <div class="onboarding-image">
+                    <div class="icon-container">
+                        <span class="material-icons onboarding-icon">recycling</span>
+                        <div class="icon-glow"></div>
+                    </div>
+                    <div class="floating-icons">
+                        <span class="material-icons floating-icon">eco</span>
+                        <span class="material-icons floating-icon">nature</span>
+                    </div>
+                </div>
+                <div class="onboarding-text">
+                    <h2>Smart Waste Tracking</h2>
+                    <p>Transform your organic waste into valuable compost with AI-powered tracking and personalized insights for your garden.</p>
+                </div>
+                <div class="onboarding-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="primary-btn onboarding-next">
+                    <span>Next</span>
+                    <span class="material-icons">arrow_forward</span>
+                </button>
+            </div>
+        </main>
+
+        <main id="onboarding-2" class="screen">
+            <header class="app-header">
+                <button class="back-btn" data-screen="onboarding-1">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>AI Insights</h2>
+                <span></span>
+            </header>
+            <div class="onboarding-background">
+                <div class="onboarding-pattern pattern-2"></div>
+            </div>
+            <div class="onboarding-content">
+                <div class="onboarding-image">
+                    <div class="icon-container">
+                        <span class="material-icons onboarding-icon">analytics</span>
+                        <div class="icon-glow"></div>
+                    </div>
+                    <div class="chart-preview">
+                        <div class="mini-chart">
+                            <div class="chart-bar" style="height: 60%"></div>
+                            <div class="chart-bar" style="height: 80%"></div>
+                            <div class="chart-bar" style="height: 45%"></div>
+                            <div class="chart-bar" style="height: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="onboarding-text">
+                    <h2>AI-Powered Insights</h2>
+                    <p>Get personalized recommendations and track your environmental impact with detailed analytics and smart suggestions.</p>
+                </div>
+                <div class="onboarding-dots">
+                    <span class="dot"></span>
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="primary-btn onboarding-next">
+                    <span>Next</span>
+                    <span class="material-icons">arrow_forward</span>
+                </button>
+            </div>
+        </main>
+
+        <main id="onboarding-3" class="screen">
+            <header class="app-header">
+                <button class="back-btn" data-screen="onboarding-2">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Earn Rewards</h2>
+                <span></span>
+            </header>
+            <div class="onboarding-background">
+                <div class="onboarding-pattern pattern-3"></div>
+            </div>
+            <div class="onboarding-content">
+                <div class="onboarding-image">
+                    <div class="icon-container">
+                        <span class="material-icons onboarding-icon">emoji_events</span>
+                        <div class="icon-glow"></div>
+                    </div>
+                    <div class="rewards-preview">
+                        <div class="reward-badge">
+                            <span class="material-icons">local_offer</span>
+                            <span>500 pts</span>
+                        </div>
+                        <div class="reward-badge">
+                            <span class="material-icons">eco</span>
+                            <span>300 pts</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="onboarding-text">
+                    <h2>Earn & Celebrate</h2>
+                    <p>Unlock achievements, earn points for sustainable actions, and redeem rewards while making a positive impact on the planet.</p>
+                </div>
+                <div class="onboarding-dots">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot active"></span>
+                </div>
+                <button class="primary-btn onboarding-next">
+                    <span>Get Started</span>
+                    <span class="material-icons">rocket_launch</span>
+                </button>
+            </div>
+        </main>
+
+        <!-- Welcome Page -->
+        <main id="welcome-screen" class="screen">
+            <header class="app-header">
+                <button class="back-btn" data-screen="onboarding-3">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Welcome</h2>
+                <span></span>
+            </header>
+            <div class="welcome-content">
+                <div class="welcome-logo">
+                    <span class="material-icons logo-icon">eco</span>
+                    <h1>Welcome to GreenLoop</h1>
+                </div>
+                <p>Join thousands of users making a difference</p>
+                <div class="welcome-buttons">
+                    <button class="primary-btn welcome-login">Login</button>
+                    <button class="secondary-btn welcome-signup">Sign Up</button>
+                </div>
+                <a href="#" class="forgot-password-link">Forgot Password?</a>
+            </div>
+        </main>
+
+        <!-- Authentication Pages -->
+        <main id="login-screen" class="screen">
+            <div class="auth-background">
+                <div class="auth-pattern login-pattern"></div>
+                <div class="floating-elements">
+                    <div class="floating-leaf leaf-1">🌱</div>
+                    <div class="floating-leaf leaf-2">🍃</div>
+                    <div class="floating-leaf leaf-3">🌿</div>
+                </div>
+            </div>
+            <header class="app-header">
+                <button class="back-btn" data-screen="welcome-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Welcome Back</h2>
+                <span></span>
+            </header>
+            <div class="auth-content">
+                <div class="auth-form">
+                    <div class="auth-header">
+                        <div class="auth-icon">
+                            <span class="material-icons">eco</span>
+                        </div>
+                        <h3>Sign in to GreenLoop</h3>
+                        <p>Continue your sustainable journey</p>
+                    </div>
+                    <div class="input-group">
+                        <label>Email Address</label>
+                        <div class="input-container">
+                            <span class="material-icons input-icon">email</span>
+                            <input type="email" placeholder="Enter your email address">
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label>Password</label>
+                        <div class="input-container">
+                            <span class="material-icons input-icon">lock</span>
+                            <input type="password" placeholder="Enter your password">
+                            <button class="password-toggle">
+                                <span class="material-icons">visibility</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="auth-options">
+                        <label class="remember-me">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            Remember me
+                        </label>
+                        <a href="#" class="forgot-link" data-screen="forgot-password-screen">Forgot Password?</a>
+                    </div>
+                    <button class="primary-btn auth-submit">
+                        <span>Sign In</span>
+                        <span class="material-icons">arrow_forward</span>
+                    </button>
+                    <div class="divider">
+                        <span>or</span>
+                    </div>
+                    <button class="social-btn google-btn">
+                        <span class="material-icons">login</span>
+                        <span>Continue with Google</span>
+                    </button>
+                    <p class="auth-switch">Don't have an account? <a href="#" class="auth-link" data-screen="signup-screen">Sign Up</a></p>
+                </div>
+            </div>
+        </main>
+
+        <main id="signup-screen" class="screen">
+            <div class="auth-background">
+                <div class="auth-pattern signup-pattern"></div>
+                <div class="floating-elements">
+                    <div class="floating-leaf leaf-1">🌱</div>
+                    <div class="floating-leaf leaf-2">🍃</div>
+                    <div class="floating-leaf leaf-3">🌿</div>
+                </div>
+            </div>
+            <header class="app-header">
+                <button class="back-btn" data-screen="welcome-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Join GreenLoop</h2>
+                <span></span>
+            </header>
+            <div class="auth-content">
+                <div class="auth-form">
+                    <div class="auth-header">
+                        <div class="auth-icon">
+                            <span class="material-icons">person_add</span>
+                        </div>
+                        <h3>Create Your Account</h3>
+                        <p>Start your sustainable journey today</p>
+                    </div>
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <div class="input-container">
+                            <span class="material-icons input-icon">person</span>
+                            <input type="text" placeholder="Enter your full name">
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label>Email Address</label>
+                        <div class="input-container">
+                            <span class="material-icons input-icon">email</span>
+                            <input type="email" placeholder="Enter your email address">
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label>Password</label>
+                        <div class="input-container">
+                            <span class="material-icons input-icon">lock</span>
+                            <input type="password" placeholder="Create a strong password">
+                            <button class="password-toggle">
+                                <span class="material-icons">visibility</span>
+                            </button>
+                        </div>
+                        <div class="password-strength">
+                            <div class="strength-bar">
+                                <div class="strength-fill"></div>
+                            </div>
+                            <span class="strength-text">Password strength</span>
+                        </div>
+                    </div>
+                    <div class="terms-agreement">
+                        <label class="remember-me">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            I agree to the <a href="#" class="terms-link">Terms of Service</a> and <a href="#" class="terms-link">Privacy Policy</a>
+                        </label>
+                    </div>
+                    <button class="primary-btn auth-submit">
+                        <span>Create Account</span>
+                        <span class="material-icons">rocket_launch</span>
+                    </button>
+                    <div class="divider">
+                        <span>or</span>
+                    </div>
+                    <button class="social-btn google-btn">
+                        <span class="material-icons">login</span>
+                        <span>Continue with Google</span>
+                    </button>
+                    <p class="auth-switch">Already have an account? <a href="#" class="auth-link" data-screen="login-screen">Sign In</a></p>
+                </div>
+            </div>
+        </main>
+
+        <main id="forgot-password-screen" class="screen">
+            <div class="auth-background">
+                <div class="auth-pattern forgot-pattern"></div>
+                <div class="floating-elements">
+                    <div class="floating-leaf leaf-1">🔑</div>
+                    <div class="floating-leaf leaf-2">📧</div>
+                    <div class="floating-leaf leaf-3">🔐</div>
+                </div>
+            </div>
+            <header class="app-header">
+                <button class="back-btn" data-screen="login-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Reset Password</h2>
+                <span></span>
+            </header>
+            <div class="auth-content">
+                <div class="auth-form">
+                    <div class="auth-header">
+                        <div class="auth-icon">
+                            <span class="material-icons">lock_reset</span>
+                        </div>
+                        <h3>Forgot Your Password?</h3>
+                        <p>No worries! Enter your email and we'll send you a reset link</p>
+                    </div>
+                    <div class="input-group">
+                        <label>Email Address</label>
+                        <div class="input-container">
+                            <span class="material-icons input-icon">email</span>
+                            <input type="email" placeholder="Enter your email address">
+                        </div>
+                    </div>
+                    <div class="reset-info">
+                        <div class="info-card">
+                            <span class="material-icons">info</span>
+                            <div>
+                                <h4>What happens next?</h4>
+                                <p>We'll send you a secure link to reset your password. Check your email and follow the instructions.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="primary-btn auth-submit">
+                        <span>Send Reset Link</span>
+                        <span class="material-icons">send</span>
+                    </button>
+                    <div class="back-to-login">
+                        <a href="#" class="auth-link" data-screen="login-screen">
+                            <span class="material-icons">arrow_back</span>
+                            Back to Sign In
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Dashboard -->
+        <main id="dashboard-screen" class="screen">
+            <div class="dashboard-background">
+                <div class="dashboard-pattern"></div>
+                <div class="floating-elements">
+                    <div class="floating-leaf leaf-1">🌱</div>
+                    <div class="floating-leaf leaf-2">🍃</div>
+                    <div class="floating-leaf leaf-3">🌿</div>
+                    <div class="floating-leaf leaf-4">🌾</div>
+                </div>
+            </div>
+            <header class="app-header">
+                <div class="header-content">
+                    <div class="welcome-section">
+                        <h2>Good Morning!</h2>
+                        <p>Ready to make a difference?</p>
+                    </div>
+                    <div class="header-actions">
+                        <button class="notification-btn">
+                            <span class="material-icons">notifications</span>
+                            <span class="notification-badge">3</span>
+                        </button>
+                        <div class="profile-avatar">
+                            <span class="material-icons">person</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <div class="content">
+                <div class="dashboard-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <span class="material-icons">inventory</span>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-number">12</span>
+                            <span class="stat-label">Items Tracked</span>
+                            <div class="stat-trend">
+                                <span class="material-icons">trending_up</span>
+                                <span>+2 this week</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <span class="material-icons">eco</span>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-number">3.2kg</span>
+                            <span class="stat-label">Waste Diverted</span>
+                            <div class="stat-trend">
+                                <span class="material-icons">trending_up</span>
+                                <span>+0.5kg today</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <span class="material-icons">analytics</span>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-number">85%</span>
+                            <span class="stat-label">Compost Rate</span>
+                            <div class="stat-trend">
+                                <span class="material-icons">trending_up</span>
+                                <span>+5% this month</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="quick-actions">
+                    <h3>Quick Actions</h3>
+                    <div class="action-grid">
+                        <button class="action-btn primary-action" data-screen="garden-planner-screen">
+                            <div class="action-icon">
+                                <span class="material-icons">yard</span>
+                            </div>
+                            <div class="action-content">
+                                <span class="action-title">Garden Planner</span>
+                                <span class="action-subtitle">Plan your garden</span>
+                            </div>
+                            <span class="material-icons action-arrow">arrow_forward</span>
+                        </button>
+                        <button class="action-btn" data-screen="plant-growth-tracker-screen">
+                            <div class="action-icon">
+                                <span class="material-icons">trending_up</span>
+                            </div>
+                            <div class="action-content">
+                                <span class="action-title">Growth Tracker</span>
+                                <span class="action-subtitle">Monitor plant growth</span>
+                            </div>
+                            <span class="material-icons action-arrow">arrow_forward</span>
+                        </button>
+                        <button class="action-btn" data-screen="ai-gardening-assistant-screen">
+                            <div class="action-icon">
+                                <span class="material-icons">smart_toy</span>
+                            </div>
+                            <div class="action-content">
+                                <span class="action-title">AI Garden Assistant</span>
+                                <span class="action-subtitle">Get gardening help</span>
+                            </div>
+                            <span class="material-icons action-arrow">arrow_forward</span>
+                        </button>
+                        <button class="action-btn" data-screen="community-forum-screen">
+                            <div class="action-icon">
+                                <span class="material-icons">forum</span>
+                            </div>
+                            <div class="action-content">
+                                <span class="action-title">Community Forum</span>
+                                <span class="action-subtitle">Connect & discuss</span>
+                            </div>
+                            <span class="material-icons action-arrow">arrow_forward</span>
+                        </button>
+                        <button class="action-btn" data-screen="nearby-gardens-map-screen">
+                            <div class="action-icon">
+                                <span class="material-icons">map</span>
+                            </div>
+                            <div class="action-content">
+                                <span class="action-title">Nearby Gardens</span>
+                                <span class="action-subtitle">Find local gardens</span>
+                            </div>
+                            <span class="material-icons action-arrow">arrow_forward</span>
+                        </button>
+                        <button class="action-btn" data-screen="events-workshops-screen">
+                            <div class="action-icon">
+                                <span class="material-icons">event</span>
+                            </div>
+                            <div class="action-content">
+                                <span class="action-title">Events & Workshops</span>
+                                <span class="action-subtitle">Learn & connect</span>
+                            </div>
+                            <span class="material-icons action-arrow">arrow_forward</span>
+                        </button>
+                        <button class="action-btn" data-screen="compost-guide-screen">
+                            <div class="action-icon">
+                                <span class="material-icons">eco</span>
+                            </div>
+                            <div class="action-content">
+                                <span class="action-title">Compost Guide</span>
+                                <span class="action-subtitle">Learn composting</span>
+                            </div>
+                            <span class="material-icons action-arrow">arrow_forward</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="recent-activity">
+                    <h3>Recent Activity</h3>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-icon">
+                                <span class="material-icons">recycling</span>
+                            </div>
+                            <div class="activity-content">
+                                <span class="activity-title">Composted 2kg of food waste</span>
+                                <span class="activity-time">2 hours ago</span>
+                            </div>
+                            <div class="activity-points">+50 pts</div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">
+                                <span class="material-icons">emoji_events</span>
+                            </div>
+                            <div class="activity-content">
+                                <span class="activity-title">Earned "Eco Warrior" badge</span>
+                                <span class="activity-time">Yesterday</span>
+                            </div>
+                            <div class="activity-points">+100 pts</div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">
+                                <span class="material-icons">trending_up</span>
+                            </div>
+                            <div class="activity-content">
+                                <span class="activity-title">Compost rate improved by 5%</span>
+                                <span class="activity-time">3 days ago</span>
+                            </div>
+                            <div class="activity-points">+25 pts</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Compost Guide Screen -->
+        <main id="compost-guide-screen" class="screen">
+            <div class="guide-background">
+                <div class="guide-pattern"></div>
+                <div class="floating-elements">
+                    <div class="floating-leaf leaf-1">🌱</div>
+                    <div class="floating-leaf leaf-2">🍃</div>
+                    <div class="floating-leaf leaf-3">🌿</div>
+                    <div class="floating-leaf leaf-4">🌾</div>
+                </div>
+            </div>
+            <header class="app-header">
+                <button class="back-btn" data-screen="dashboard-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Compost Guide</h2>
+                <span class="material-icons">help_outline</span>
+            </header>
+            <div class="content">
+                <div class="guide-hero">
+                    <div class="hero-content">
+                        <h3>Master the Art of Composting</h3>
+                        <p>Transform your kitchen waste into nutrient-rich soil with our comprehensive guide</p>
+                    </div>
+                    <div class="hero-image">
+                        <span class="material-icons">eco</span>
+                    </div>
+                </div>
+
+                <div class="guide-sections">
+                    <div class="guide-card">
+                        <div class="card-header">
+                            <span class="material-icons">science</span>
+                            <h4>Composting Basics</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="step-item">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h5>Choose Your Method</h5>
+                                    <p>Hot composting, cold composting, or vermicomposting - pick what works for you</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h5>Balance Green & Brown</h5>
+                                    <p>Mix 2 parts brown materials (leaves, paper) with 1 part green materials (food scraps)</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h5>Maintain Moisture</h5>
+                                    <p>Keep it as moist as a wrung-out sponge for optimal decomposition</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="guide-card">
+                        <div class="card-header">
+                            <span class="material-icons">check_circle</span>
+                            <h4>What to Compost</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="compost-items">
+                                <div class="item-category">
+                                    <h5>✅ Green Materials</h5>
+                                    <div class="item-list">
+                                        <span class="item-tag">Fruit scraps</span>
+                                        <span class="item-tag">Vegetable peels</span>
+                                        <span class="item-tag">Coffee grounds</span>
+                                        <span class="item-tag">Grass clippings</span>
+                                    </div>
+                                </div>
+                                <div class="item-category">
+                                    <h5>✅ Brown Materials</h5>
+                                    <div class="item-list">
+                                        <span class="item-tag">Dry leaves</span>
+                                        <span class="item-tag">Cardboard</span>
+                                        <span class="item-tag">Newspaper</span>
+                                        <span class="item-tag">Wood chips</span>
+                                    </div>
+                                </div>
+                                <div class="item-category">
+                                    <h5>❌ Avoid These</h5>
+                                    <div class="item-list avoid">
+                                        <span class="item-tag">Meat & dairy</span>
+                                        <span class="item-tag">Oily foods</span>
+                                        <span class="item-tag">Diseased plants</span>
+                                        <span class="item-tag">Pet waste</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="guide-card">
+                        <div class="card-header">
+                            <span class="material-icons">schedule</span>
+                            <h4>Timeline & Tips</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-content">
+                                        <h5>Week 1-2</h5>
+                                        <p>Initial decomposition begins, temperature rises</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-content">
+                                        <h5>Week 3-8</h5>
+                                        <p>Active composting phase, turn regularly</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-content">
+                                        <h5>Week 9-12</h5>
+                                        <p>Maturation phase, ready for use</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Compost Progress Tracker Screen -->
+        <main id="progress-tracker-screen" class="screen">
+            <div class="tracker-background">
+                <div class="tracker-pattern"></div>
+                <div class="floating-elements">
+                    <div class="floating-leaf leaf-1">📊</div>
+                    <div class="floating-leaf leaf-2">📈</div>
+                    <div class="floating-leaf leaf-3">🎯</div>
+                    <div class="floating-leaf leaf-4">⭐</div>
+                </div>
+            </div>
+            <header class="app-header">
+                <button class="back-btn" data-screen="dashboard-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Progress Tracker</h2>
+                <span class="material-icons">analytics</span>
+            </header>
+            <div class="content">
+                <div class="progress-overview">
+                    <div class="progress-card">
+                        <div class="progress-header">
+                            <h3>Current Compost Status</h3>
+                            <div class="status-badge active">Active</div>
+                        </div>
+                        <div class="progress-circle">
+                            <div class="circle-progress" data-progress="65">
+                                <span class="progress-text">65%</span>
+                            </div>
+                            <div class="progress-info">
+                                <p>Ready in 3 weeks</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tracker-sections">
+                    <div class="tracker-card">
+                        <div class="card-header">
+                            <span class="material-icons">thermostat</span>
+                            <h4>Temperature Monitoring</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="temp-display">
+                                <div class="temp-value">42°C</div>
+                                <div class="temp-status">Optimal Range</div>
+                            </div>
+                            <div class="temp-chart">
+                                <div class="chart-bar" style="height: 70%"></div>
+                                <div class="chart-bar" style="height: 85%"></div>
+                                <div class="chart-bar" style="height: 90%"></div>
+                                <div class="chart-bar" style="height: 75%"></div>
+                                <div class="chart-bar" style="height: 80%"></div>
+                                <div class="chart-bar" style="height: 88%"></div>
+                                <div class="chart-bar" style="height: 82%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tracker-card">
+                        <div class="card-header">
+                            <span class="material-icons">water_drop</span>
+                            <h4>Moisture Levels</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="moisture-meter">
+                                <div class="meter-fill" style="width: 60%"></div>
+                            </div>
+                            <div class="moisture-info">
+                                <span class="moisture-value">60%</span>
+                                <span class="moisture-status">Good</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tracker-card">
+                        <div class="card-header">
+                            <span class="material-icons">recycling</span>
+                            <h4>Material Balance</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="balance-chart">
+                                <div class="balance-item">
+                                    <div class="balance-label">Green Materials</div>
+                                    <div class="balance-bar">
+                                        <div class="balance-fill green" style="width: 40%"></div>
+                                    </div>
+                                    <span class="balance-percent">40%</span>
+                                </div>
+                                <div class="balance-item">
+                                    <div class="balance-label">Brown Materials</div>
+                                    <div class="balance-bar">
+                                        <div class="balance-fill brown" style="width: 60%"></div>
+                                    </div>
+                                    <span class="balance-percent">60%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tracker-card">
+                        <div class="card-header">
+                            <span class="material-icons">schedule</span>
+                            <h4>Next Actions</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="action-list">
+                                <div class="action-item">
+                                    <span class="material-icons">autorenew</span>
+                                    <div class="action-text">
+                                        <h5>Turn the pile</h5>
+                                        <p>Due in 2 days</p>
+                                    </div>
+                                    <button class="action-btn-small">Mark Done</button>
+                                </div>
+                                <div class="action-item">
+                                    <span class="material-icons">water_drop</span>
+                                    <div class="action-text">
+                                        <h5>Add water</h5>
+                                        <p>If moisture < 50%</p>
+                                    </div>
+                                    <button class="action-btn-small">Add Water</button>
+                                </div>
+                                <div class="action-item">
+                                    <span class="material-icons">add</span>
+                                    <div class="action-text">
+                                        <h5>Add brown materials</h5>
+                                        <p>Balance the ratio</p>
+                                    </div>
+                                    <button class="action-btn-small">Add Materials</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- AI Compost Assistant Screen -->
+        <main id="ai-assistant-screen" class="screen">
+            <div class="assistant-background">
+                <div class="assistant-pattern"></div>
+                <div class="floating-elements">
+                    <div class="floating-leaf leaf-1">🤖</div>
+                    <div class="floating-leaf leaf-2">💡</div>
+                    <div class="floating-leaf leaf-3">🌱</div>
+                    <div class="floating-leaf leaf-4">✨</div>
+                </div>
+            </div>
+            <header class="app-header">
+                <button class="back-btn" data-screen="dashboard-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>AI Assistant</h2>
+                <span class="material-icons">smart_toy</span>
+            </header>
+            <div class="content">
+                <div class="assistant-chat">
+                    <div class="chat-header">
+                        <div class="assistant-avatar">
+                            <span class="material-icons">psychology</span>
+                        </div>
+                        <div class="assistant-info">
+                            <h3>CompostBot</h3>
+                            <p>Your AI composting expert</p>
+                        </div>
+                        <div class="status-indicator online"></div>
+                    </div>
+
+                    <div class="chat-messages">
+                        <div class="message assistant-message">
+                            <div class="message-avatar">
+                                <span class="material-icons">psychology</span>
+                            </div>
+                            <div class="message-content">
+                                <p>Hi! I'm your AI composting assistant. I can help you with composting tips, troubleshoot issues, and answer any questions you have about your compost pile. What would you like to know?</p>
+                                <span class="message-time">Just now</span>
+                            </div>
+                        </div>
+
+                        <div class="message user-message">
+                            <div class="message-content">
+                                <p>My compost smells bad, what should I do?</p>
+                                <span class="message-time">2 min ago</span>
+                            </div>
+                        </div>
+
+                        <div class="message assistant-message">
+                            <div class="message-avatar">
+                                <span class="material-icons">psychology</span>
+                            </div>
+                            <div class="message-content">
+                                <p>Bad smells usually indicate too much green material or poor aeration. Try these solutions:</p>
+                                <ul>
+                                    <li>Add more brown materials (leaves, cardboard)</li>
+                                    <li>Turn the pile to improve aeration</li>
+                                    <li>Check for meat or dairy products</li>
+                                </ul>
+                                <span class="message-time">1 min ago</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quick-questions">
+                        <h4>Quick Questions</h4>
+                        <div class="question-chips">
+                            <button class="question-chip">How often should I turn?</button>
+                            <button class="question-chip">What's the ideal temperature?</button>
+                            <button class="question-chip">Can I compost citrus peels?</button>
+                            <button class="question-chip">How long does it take?</button>
+                        </div>
+                    </div>
+
+                    <div class="chat-input">
+                        <div class="input-container">
+                            <input type="text" placeholder="Ask me anything about composting..." class="chat-input-field">
+                            <button class="send-btn">
+                                <span class="material-icons">send</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="assistant-features">
+                    <div class="feature-card">
+                        <span class="material-icons">camera_alt</span>
+                        <h4>Photo Analysis</h4>
+                        <p>Upload a photo of your compost for instant analysis</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="material-icons">insights</span>
+                        <h4>Smart Recommendations</h4>
+                        <p>Get personalized tips based on your progress</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="material-icons">schedule</span>
+                        <h4>Reminder System</h4>
+                        <p>Never miss important composting tasks</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Garden Planner Screen -->
+        <main id="garden-planner-screen" class="screen">
+            <div class="planner-background">
+                <div class="planner-pattern"></div>
+                <div class="floating-elements">
+                    <div class="floating-leaf leaf-1">🌱</div>
+                    <div class="floating-leaf leaf-2">🌿</div>
+                    <div class="floating-leaf leaf-3">🌾</div>
+                    <div class="floating-leaf leaf-4">🌻</div>
+                </div>
+            </div>
+            <header class="app-header">
+                <button class="back-btn" data-screen="dashboard-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Garden Planner</h2>
+                <span class="material-icons">calendar_today</span>
+            </header>
+            <div class="content">
+                <div class="planner-hero">
+                    <div class="hero-content">
+                        <h3>Plan Your Perfect Garden</h3>
+                        <p>Design, schedule, and optimize your garden layout for maximum yield</p>
+                    </div>
+                    <div class="hero-image">
+                        <span class="material-icons">yard</span>
+                    </div>
+                </div>
+
+                <div class="planner-sections">
+                    <div class="planner-card">
+                        <div class="card-header">
+                            <span class="material-icons">calendar_month</span>
+                            <h4>Planting Calendar</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="calendar-view">
+                                <div class="calendar-month">
+                                    <h5>October 2024</h5>
+                                    <div class="calendar-grid">
+                                        <div class="calendar-day">
+                                            <span class="day-number">1</span>
+                                            <div class="day-tasks">
+                                                <span class="task-dot sow"></span>
+                                                <span class="task-dot harvest"></span>
+                                            </div>
+                                        </div>
+                                        <div class="calendar-day">
+                                            <span class="day-number">2</span>
+                                            <div class="day-tasks">
+                                                <span class="task-dot water"></span>
+                                            </div>
+                                        </div>
+                                        <div class="calendar-day">
+                                            <span class="day-number">3</span>
+                                            <div class="day-tasks">
+                                                <span class="task-dot transplant"></span>
+                                            </div>
+                                        </div>
+                                        <div class="calendar-day">
+                                            <span class="day-number">4</span>
+                                            <div class="day-tasks">
+                                                <span class="task-dot fertilize"></span>
+                                            </div>
+                                        </div>
+                                        <div class="calendar-day">
+                                            <span class="day-number">5</span>
+                                            <div class="day-tasks">
+                                                <span class="task-dot sow"></span>
+                                            </div>
+                                        </div>
+                                        <div class="calendar-day">
+                                            <span class="day-number">6</span>
+                                            <div class="day-tasks">
+                                                <span class="task-dot harvest"></span>
+                                            </div>
+                                        </div>
+                                        <div class="calendar-day">
+                                            <span class="day-number">7</span>
+                                            <div class="day-tasks">
+                                                <span class="task-dot water"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="planner-card">
+                        <div class="card-header">
+                            <span class="material-icons">grid_view</span>
+                            <h4>Garden Layout</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="garden-grid">
+                                <div class="garden-plot">
+                                    <div class="plot-item tomato">
+                                        <span class="material-icons">local_florist</span>
+                                        <span>Tomatoes</span>
+                                    </div>
+                                </div>
+                                <div class="garden-plot">
+                                    <div class="plot-item lettuce">
+                                        <span class="material-icons">eco</span>
+                                        <span>Lettuce</span>
+                                    </div>
+                                </div>
+                                <div class="garden-plot">
+                                    <div class="plot-item herbs">
+                                        <span class="material-icons">spa</span>
+                                        <span>Herbs</span>
+                                    </div>
+                                </div>
+                                <div class="garden-plot">
+                                    <div class="plot-item empty">
+                                        <span class="material-icons">add</span>
+                                        <span>Add Plant</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="planner-card">
+                        <div class="card-header">
+                            <span class="material-icons">lightbulb</span>
+                            <h4>Smart Recommendations</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="recommendations">
+                                <div class="recommendation-item">
+                                    <span class="material-icons">wb_sunny</span>
+                                    <div class="rec-content">
+                                        <h5>Plant Spinach</h5>
+                                        <p>Perfect time to plant spinach for winter harvest</p>
+                                    </div>
+                                </div>
+                                <div class="recommendation-item">
+                                    <span class="material-icons">water_drop</span>
+                                    <div class="rec-content">
+                                        <h5>Water Tomatoes</h5>
+                                        <p>Your tomatoes need watering today</p>
+                                    </div>
+                                </div>
+                                <div class="recommendation-item">
+                                    <span class="material-icons">pest_control</span>
+                                    <div class="rec-content">
+                                        <h5>Check for Pests</h5>
+                                        <p>Inspect lettuce for aphids this week</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Plant Growth Tracker Screen -->
+        <main id="plant-growth-tracker-screen" class="screen">
+            <div class="growth-background">
+                <div class="growth-pattern"></div>
+                <div class="floating-elements">
+                    <div class="floating-leaf leaf-1">📈</div>
+                    <div class="floating-leaf leaf-2">🌱</div>
+                    <div class="floating-leaf leaf-3">📊</div>
+                    <div class="floating-leaf leaf-4">🌿</div>
+                </div>
+            </div>
+            <header class="app-header">
+                <button class="back-btn" data-screen="dashboard-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Growth Tracker</h2>
+                <span class="material-icons">trending_up</span>
+            </header>
+            <div class="content">
+                <div class="growth-overview">
+                    <div class="growth-card">
+                        <div class="growth-header">
+                            <h3>Plant Growth Progress</h3>
+                            <div class="growth-status">Growing Well</div>
+                        </div>
+                        <div class="growth-stats">
+                            <div class="stat-item">
+                                <span class="stat-icon">🌱</span>
+                                <div class="stat-info">
+                                    <span class="stat-value">12</span>
+                                    <span class="stat-label">Active Plants</span>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-icon">📏</span>
+                                <div class="stat-info">
+                                    <span class="stat-value">8.5cm</span>
+                                    <span class="stat-label">Avg Height</span>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-icon">📅</span>
+                                <div class="stat-info">
+                                    <span class="stat-value">23</span>
+                                    <span class="stat-label">Days Growing</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="growth-sections">
+                    <div class="growth-card">
+                        <div class="card-header">
+                            <span class="material-icons">timeline</span>
+                            <h4>Growth Timeline</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="timeline-chart">
+                                <div class="chart-container">
+                                    <div class="growth-line">
+                                        <div class="growth-point" style="left: 10%; bottom: 20%;" data-day="1"></div>
+                                        <div class="growth-point" style="left: 25%; bottom: 35%;" data-day="5"></div>
+                                        <div class="growth-point" style="left: 40%; bottom: 50%;" data-day="10"></div>
+                                        <div class="growth-point" style="left: 55%; bottom: 65%;" data-day="15"></div>
+                                        <div class="growth-point" style="left: 70%; bottom: 80%;" data-day="20"></div>
+                                        <div class="growth-point active" style="left: 85%; bottom: 90%;" data-day="23"></div>
+                                    </div>
+                                </div>
+                                <div class="timeline-labels">
+                                    <span>Week 1</span>
+                                    <span>Week 2</span>
+                                    <span>Week 3</span>
+                                    <span>Week 4</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="growth-card">
+                        <div class="card-header">
+                            <span class="material-icons">local_florist</span>
+                            <h4>Plant Health</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="health-metrics">
+                                <div class="metric-item">
+                                    <div class="metric-label">Water Level</div>
+                                    <div class="metric-bar">
+                                        <div class="metric-fill water" style="width: 75%"></div>
+                                    </div>
+                                    <span class="metric-value">75%</span>
+                                </div>
+                                <div class="metric-item">
+                                    <div class="metric-label">Sunlight</div>
+                                    <div class="metric-bar">
+                                        <div class="metric-fill sun" style="width: 90%"></div>
+                                    </div>
+                                    <span class="metric-value">90%</span>
+                                </div>
+                                <div class="metric-item">
+                                    <div class="metric-label">Nutrients</div>
+                                    <div class="metric-bar">
+                                        <div class="metric-fill nutrients" style="width: 60%"></div>
+                                    </div>
+                                    <span class="metric-value">60%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="growth-card">
+                        <div class="card-header">
+                            <span class="material-icons">photo_camera</span>
+                            <h4>Growth Photos</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="photo-timeline">
+                                <div class="photo-item">
+                                    <div class="photo-placeholder">
+                                        <span class="material-icons">image</span>
+                                    </div>
+                                    <div class="photo-info">
+                                        <span class="photo-date">Day 1</span>
+                                        <span class="photo-desc">Seedling planted</span>
+                                    </div>
+                                </div>
+                                <div class="photo-item">
+                                    <div class="photo-placeholder">
+                                        <span class="material-icons">image</span>
+                                    </div>
+                                    <div class="photo-info">
+                                        <span class="photo-date">Day 7</span>
+                                        <span class="photo-desc">First leaves</span>
+                                    </div>
+                                </div>
+                                <div class="photo-item">
+                                    <div class="photo-placeholder">
+                                        <span class="material-icons">image</span>
+                                    </div>
+                                    <div class="photo-info">
+                                        <span class="photo-date">Day 14</span>
+                                        <span class="photo-desc">Growing strong</span>
+                                    </div>
+                                </div>
+                                <div class="photo-item">
+                                    <div class="photo-placeholder">
+                                        <span class="material-icons">add_a_photo</span>
+                                    </div>
+                                    <div class="photo-info">
+                                        <span class="photo-date">Today</span>
+                                        <span class="photo-desc">Add photo</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Community Forum Screen -->
+        <main id="community-forum-screen" class="screen">
+            <div class="forum-background">
+                <div class="forum-pattern"></div>
+                <div class="floating-elements">
+                    <div class="floating-leaf leaf-1">💬</div>
+                    <div class="floating-leaf leaf-2">👥</div>
+                    <div class="floating-leaf leaf-3">🌱</div>
+                    <div class="floating-leaf leaf-4">💡</div>
+                </div>
+            </div>
+            <header class="app-header">
+                <button class="back-btn" data-screen="dashboard-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Community Forum</h2>
+                <span class="material-icons">forum</span>
+            </header>
+            <div class="content">
+                <div class="forum-hero">
+                    <div class="hero-content">
+                        <h3>Connect with Gardeners</h3>
+                        <p>Share tips, ask questions, and learn from the community</p>
+                    </div>
+                    <div class="hero-image">
+                        <span class="material-icons">groups</span>
+                    </div>
+                </div>
+
+                <div class="forum-sections">
+                    <div class="forum-card">
+                        <div class="card-header">
+                            <span class="material-icons">trending_up</span>
+                            <h4>Trending Discussions</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="discussion-list">
+                                <div class="discussion-item">
+                                    <div class="discussion-avatar">
+                                        <span class="material-icons">person</span>
+                                    </div>
+                                    <div class="discussion-content">
+                                        <h5>Best soil for tomatoes in winter?</h5>
+                                        <p>Looking for advice on preparing soil for winter tomato growing...</p>
+                                        <div class="discussion-meta">
+                                            <span class="author">Sarah M.</span>
+                                            <span class="time">2 hours ago</span>
+                                            <span class="replies">12 replies</span>
+                                        </div>
+                                    </div>
+                                    <div class="discussion-stats">
+                                        <span class="material-icons">thumb_up</span>
+                                        <span>24</span>
+                                    </div>
+                                </div>
+                                <div class="discussion-item">
+                                    <div class="discussion-avatar">
+                                        <span class="material-icons">person</span>
+                                    </div>
+                                    <div class="discussion-content">
+                                        <h5>Composting tips for beginners</h5>
+                                        <p>Just started composting and need some guidance on what to add...</p>
+                                        <div class="discussion-meta">
+                                            <span class="author">Mike R.</span>
+                                            <span class="time">5 hours ago</span>
+                                            <span class="replies">8 replies</span>
+                                        </div>
+                                    </div>
+                                    <div class="discussion-stats">
+                                        <span class="material-icons">thumb_up</span>
+                                        <span>18</span>
+                                    </div>
+                                </div>
+                                <div class="discussion-item">
+                                    <div class="discussion-avatar">
+                                        <span class="material-icons">person</span>
+                                    </div>
+                                    <div class="discussion-content">
+                                        <h5>Pest control without chemicals</h5>
+                                        <p>What are the best natural methods to keep pests away from my garden?</p>
+                                        <div class="discussion-meta">
+                                            <span class="author">Emma L.</span>
+                                            <span class="time">1 day ago</span>
+                                            <span class="replies">15 replies</span>
+                                        </div>
+                                    </div>
+                                    <div class="discussion-stats">
+                                        <span class="material-icons">thumb_up</span>
+                                        <span>31</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="forum-card">
+                        <div class="card-header">
+                            <span class="material-icons">category</span>
+                            <h4>Categories</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="category-grid">
+                                <div class="category-item">
+                                    <span class="material-icons">eco</span>
+                                    <h5>Composting</h5>
+                                    <span class="post-count">45 posts</span>
+                                </div>
+                                <div class="category-item">
+                                    <span class="material-icons">local_florist</span>
+                                    <h5>Plant Care</h5>
+                                    <span class="post-count">78 posts</span>
+                                </div>
+                                <div class="category-item">
+                                    <span class="material-icons">pest_control</span>
+                                    <h5>Pest Control</h5>
+                                    <span class="post-count">32 posts</span>
+                                </div>
+                                <div class="category-item">
+                                    <span class="material-icons">wb_sunny</span>
+                                    <h5>Seasonal Tips</h5>
+                                    <span class="post-count">56 posts</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="forum-card">
+                        <div class="card-header">
+                            <span class="material-icons">star</span>
+                            <h4>Top Contributors</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="contributors-list">
+                                <div class="contributor-item">
+                                    <div class="contributor-avatar">
+                                        <span class="material-icons">person</span>
+                                    </div>
+                                    <div class="contributor-info">
+                                        <h5>GreenThumb Sarah</h5>
+                                        <p>Expert Gardener</p>
+                                        <div class="contributor-badges">
+                                            <span class="badge">🌱 Expert</span>
+                                            <span class="badge">⭐ Top Helper</span>
+                                        </div>
+                                    </div>
+                                    <div class="contributor-stats">
+                                        <span class="points">2,450</span>
+                                        <span class="label">points</span>
+                                    </div>
+                                </div>
+                                <div class="contributor-item">
+                                    <div class="contributor-avatar">
+                                        <span class="material-icons">person</span>
+                                    </div>
+                                    <div class="contributor-info">
+                                        <h5>Compost King</h5>
+                                        <p>Composting Specialist</p>
+                                        <div class="contributor-badges">
+                                            <span class="badge">♻️ Compost Pro</span>
+                                            <span class="badge">🏆 Mentor</span>
+                                        </div>
+                                    </div>
+                                    <div class="contributor-stats">
+                                        <span class="points">1,890</span>
+                                        <span class="label">points</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Nearby Gardens Map Screen -->
+        <main id="nearby-gardens-map-screen" class="screen">
+            <div class="map-background">
+                <div class="map-pattern"></div>
+                <div class="floating-elements">
+                    <div class="floating-leaf leaf-1">🗺️</div>
+                    <div class="floating-leaf leaf-2">🌱</div>
+                    <div class="floating-leaf leaf-3">📍</div>
+                    <div class="floating-leaf leaf-4">🌿</div>
+                </div>
+            </div>
+            <header class="app-header">
+                <button class="back-btn" data-screen="dashboard-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Nearby Gardens</h2>
+                <span class="material-icons">map</span>
+            </header>
+            <div class="content">
+                <div class="map-hero">
+                    <div class="hero-content">
+                        <h3>Discover Local Gardens</h3>
+                        <p>Find and connect with gardens in your area</p>
+                    </div>
+                    <div class="hero-image">
+                        <span class="material-icons">location_on</span>
+                    </div>
+                </div>
+
+                <div class="map-sections">
+                    <div class="map-card">
+                        <div class="card-header">
+                            <span class="material-icons">map</span>
+                            <h4>Interactive Map</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="map-container">
+                                <div class="map-placeholder">
+                                    <span class="material-icons">map</span>
+                                    <p>Interactive map showing nearby gardens</p>
+                                    <div class="map-legend">
+                                        <div class="legend-item">
+                                            <span class="legend-dot community"></span>
+                                            <span>Community Gardens</span>
+                                        </div>
+                                        <div class="legend-item">
+                                            <span class="legend-dot private"></span>
+                                            <span>Private Gardens</span>
+                                        </div>
+                                        <div class="legend-item">
+                                            <span class="legend-dot public"></span>
+                                            <span>Public Gardens</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="map-card">
+                        <div class="card-header">
+                            <span class="material-icons">list</span>
+                            <h4>Nearby Gardens</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="garden-list">
+                                <div class="garden-item">
+                                    <div class="garden-image">
+                                        <span class="material-icons">park</span>
+                                    </div>
+                                    <div class="garden-info">
+                                        <h5>Central Community Garden</h5>
+                                        <p>0.5 miles away • 15 members</p>
+                                        <div class="garden-tags">
+                                            <span class="tag">Organic</span>
+                                            <span class="tag">Vegetables</span>
+                                            <span class="tag">Herbs</span>
+                                        </div>
+                                    </div>
+                                    <div class="garden-actions">
+                                        <button class="action-btn-small">Visit</button>
+                                    </div>
+                                </div>
+                                <div class="garden-item">
+                                    <div class="garden-image">
+                                        <span class="material-icons">yard</span>
+                                    </div>
+                                    <div class="garden-info">
+                                        <h5>Riverside Urban Farm</h5>
+                                        <p>1.2 miles away • 8 members</p>
+                                        <div class="garden-tags">
+                                            <span class="tag">Sustainable</span>
+                                            <span class="tag">Composting</span>
+                                        </div>
+                                    </div>
+                                    <div class="garden-actions">
+                                        <button class="action-btn-small">Visit</button>
+                                    </div>
+                                </div>
+                                <div class="garden-item">
+                                    <div class="garden-image">
+                                        <span class="material-icons">spa</span>
+                                    </div>
+                                    <div class="garden-info">
+                                        <h5>Herb Garden Collective</h5>
+                                        <p>0.8 miles away • 12 members</p>
+                                        <div class="garden-tags">
+                                            <span class="tag">Herbs</span>
+                                            <span class="tag">Medicinal</span>
+                                        </div>
+                                    </div>
+                                    <div class="garden-actions">
+                                        <button class="action-btn-small">Visit</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="map-card">
+                        <div class="card-header">
+                            <span class="material-icons">add_location</span>
+                            <h4>Add Your Garden</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="add-garden">
+                                <div class="add-garden-content">
+                                    <span class="material-icons">add_circle</span>
+                                    <h5>Share Your Garden</h5>
+                                    <p>Help others discover your garden and connect with local gardeners</p>
+                                    <button class="primary-btn">Add Garden</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Events & Workshops Screen -->
+        <main id="events-workshops-screen" class="screen">
+            <div class="events-background">
+                <div class="events-pattern"></div>
+                <div class="floating-elements">
+                    <div class="floating-leaf leaf-1">📅</div>
+                    <div class="floating-leaf leaf-2">🎓</div>
+                    <div class="floating-leaf leaf-3">🌱</div>
+                    <div class="floating-leaf leaf-4">✨</div>
+                </div>
+            </div>
+            <header class="app-header">
+                <button class="back-btn" data-screen="dashboard-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Events & Workshops</h2>
+                <span class="material-icons">event</span>
+            </header>
+            <div class="content">
+                <div class="events-hero">
+                    <div class="hero-content">
+                        <h3>Learn & Connect</h3>
+                        <p>Join workshops, events, and meet fellow gardeners</p>
+                    </div>
+                    <div class="hero-image">
+                        <span class="material-icons">school</span>
+                    </div>
+                </div>
+
+                <div class="events-sections">
+                    <div class="events-card">
+                        <div class="card-header">
+                            <span class="material-icons">event_available</span>
+                            <h4>Upcoming Events</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="event-list">
+                                <div class="event-item">
+                                    <div class="event-date">
+                                        <span class="month">OCT</span>
+                                        <span class="day">15</span>
+                                    </div>
+                                    <div class="event-info">
+                                        <h5>Composting Workshop</h5>
+                                        <p>Learn the basics of composting and waste reduction</p>
+                                        <div class="event-meta">
+                                            <span class="material-icons">schedule</span>
+                                            <span>2:00 PM - 4:00 PM</span>
+                                            <span class="material-icons">location_on</span>
+                                            <span>Community Center</span>
+                                        </div>
+                                    </div>
+                                    <div class="event-actions">
+                                        <button class="action-btn-small">Join</button>
+                                    </div>
+                                </div>
+                                <div class="event-item">
+                                    <div class="event-date">
+                                        <span class="month">OCT</span>
+                                        <span class="day">22</span>
+                                    </div>
+                                    <div class="event-info">
+                                        <h5>Winter Garden Planning</h5>
+                                        <p>Prepare your garden for the winter season</p>
+                                        <div class="event-meta">
+                                            <span class="material-icons">schedule</span>
+                                            <span>10:00 AM - 12:00 PM</span>
+                                            <span class="material-icons">location_on</span>
+                                            <span>Botanical Garden</span>
+                                        </div>
+                                    </div>
+                                    <div class="event-actions">
+                                        <button class="action-btn-small">Join</button>
+                                    </div>
+                                </div>
+                                <div class="event-item">
+                                    <div class="event-date">
+                                        <span class="month">NOV</span>
+                                        <span class="day">5</span>
+                                    </div>
+                                    <div class="event-info">
+                                        <h5>Seed Swap Meet</h5>
+                                        <p>Exchange seeds and meet local gardeners</p>
+                                        <div class="event-meta">
+                                            <span class="material-icons">schedule</span>
+                                            <span>1:00 PM - 3:00 PM</span>
+                                            <span class="material-icons">location_on</span>
+                                            <span>Library Hall</span>
+                                        </div>
+                                    </div>
+                                    <div class="event-actions">
+                                        <button class="action-btn-small">Join</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="events-card">
+                        <div class="card-header">
+                            <span class="material-icons">school</span>
+                            <h4>Workshops</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="workshop-grid">
+                                <div class="workshop-item">
+                                    <div class="workshop-icon">
+                                        <span class="material-icons">eco</span>
+                                    </div>
+                                    <h5>Organic Gardening</h5>
+                                    <p>Learn sustainable gardening practices</p>
+                                    <div class="workshop-meta">
+                                        <span class="duration">2 hours</span>
+                                        <span class="level">Beginner</span>
+                                    </div>
+                                </div>
+                                <div class="workshop-item">
+                                    <div class="workshop-icon">
+                                        <span class="material-icons">pest_control</span>
+                                    </div>
+                                    <h5>Natural Pest Control</h5>
+                                    <p>Chemical-free pest management techniques</p>
+                                    <div class="workshop-meta">
+                                        <span class="duration">1.5 hours</span>
+                                        <span class="level">Intermediate</span>
+                                    </div>
+                                </div>
+                                <div class="workshop-item">
+                                    <div class="workshop-icon">
+                                        <span class="material-icons">water_drop</span>
+                                    </div>
+                                    <h5>Water Conservation</h5>
+                                    <p>Efficient watering and irrigation systems</p>
+                                    <div class="workshop-meta">
+                                        <span class="duration">1 hour</span>
+                                        <span class="level">All Levels</span>
+                                    </div>
+                                </div>
+                                <div class="workshop-item">
+                                    <div class="workshop-icon">
+                                        <span class="material-icons">local_florist</span>
+                                    </div>
+                                    <h5>Plant Propagation</h5>
+                                    <p>Learn to grow new plants from cuttings</p>
+                                    <div class="workshop-meta">
+                                        <span class="duration">2.5 hours</span>
+                                        <span class="level">Advanced</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="events-card">
+                        <div class="card-header">
+                            <span class="material-icons">groups</span>
+                            <h4>Community Meetups</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="meetup-list">
+                                <div class="meetup-item">
+                                    <div class="meetup-info">
+                                        <h5>Weekly Garden Tour</h5>
+                                        <p>Every Saturday • 9:00 AM</p>
+                                        <span class="meetup-location">Central Park Gardens</span>
+                                    </div>
+                                    <div class="meetup-stats">
+                                        <span class="attendees">12 attending</span>
+                                    </div>
+                                </div>
+                                <div class="meetup-item">
+                                    <div class="meetup-info">
+                                        <h5>Compost Club Meeting</h5>
+                                        <p>First Tuesday • 7:00 PM</p>
+                                        <span class="meetup-location">Community Center</span>
+                                    </div>
+                                    <div class="meetup-stats">
+                                        <span class="attendees">8 attending</span>
+                                    </div>
+                                </div>
+                                <div class="meetup-item">
+                                    <div class="meetup-info">
+                                        <h5>Seedling Exchange</h5>
+                                        <p>Monthly • 2:00 PM</p>
+                                        <span class="meetup-location">Library Garden</span>
+                                    </div>
+                                    <div class="meetup-stats">
+                                        <span class="attendees">15 attending</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- AI Gardening Assistant Screen -->
+        <main id="ai-gardening-assistant-screen" class="screen">
+            <div class="gardening-assistant-background">
+                <div class="gardening-assistant-pattern"></div>
+                <div class="floating-elements">
+                    <div class="floating-leaf leaf-1">🤖</div>
+                    <div class="floating-leaf leaf-2">🌱</div>
+                    <div class="floating-leaf leaf-3">💡</div>
+                    <div class="floating-leaf leaf-4">🌿</div>
+                </div>
+            </div>
+            <header class="app-header">
+                <button class="back-btn" data-screen="dashboard-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>AI Garden Assistant</h2>
+                <span class="material-icons">smart_toy</span>
+            </header>
+            <div class="content">
+                <div class="assistant-chat">
+                    <div class="chat-header">
+                        <div class="assistant-avatar">
+                            <span class="material-icons">yard</span>
+                        </div>
+                        <div class="assistant-info">
+                            <h3>GardenBot</h3>
+                            <p>Your AI gardening expert</p>
+                        </div>
+                        <div class="status-indicator online"></div>
+                    </div>
+
+                    <div class="chat-messages">
+                        <div class="message assistant-message">
+                            <div class="message-avatar">
+                                <span class="material-icons">yard</span>
+                            </div>
+                            <div class="message-content">
+                                <p>Hello! I'm your AI gardening assistant. I can help you with plant care, garden planning, pest control, and answer any gardening questions you have. What would you like to know?</p>
+                                <span class="message-time">Just now</span>
+                            </div>
+                        </div>
+
+                        <div class="message user-message">
+                            <div class="message-content">
+                                <p>My tomato plants have yellow leaves, what should I do?</p>
+                                <span class="message-time">2 min ago</span>
+                            </div>
+                        </div>
+
+                        <div class="message assistant-message">
+                            <div class="message-avatar">
+                                <span class="material-icons">yard</span>
+                            </div>
+                            <div class="message-content">
+                                <p>Yellow leaves on tomato plants usually indicate overwatering or nutrient deficiency. Here's what to check:</p>
+                                <ul>
+                                    <li>Check soil moisture - should be moist but not soggy</li>
+                                    <li>Ensure proper drainage</li>
+                                    <li>Add nitrogen-rich fertilizer</li>
+                                    <li>Check for root rot</li>
+                                </ul>
+                                <span class="message-time">1 min ago</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quick-questions">
+                        <h4>Quick Questions</h4>
+                        <div class="question-chips">
+                            <button class="question-chip">When to water plants?</button>
+                            <button class="question-chip">Best soil for tomatoes?</button>
+                            <button class="question-chip">How to prevent pests?</button>
+                            <button class="question-chip">Plant spacing guide?</button>
+                        </div>
+                    </div>
+
+                    <div class="chat-input">
+                        <div class="input-container">
+                            <input type="text" placeholder="Ask me anything about gardening..." class="chat-input-field">
+                            <button class="send-btn">
+                                <span class="material-icons">send</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="assistant-features">
+                    <div class="feature-card">
+                        <span class="material-icons">camera_alt</span>
+                        <h4>Plant Diagnosis</h4>
+                        <p>Upload photos for instant plant health analysis</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="material-icons">schedule</span>
+                        <h4>Care Reminders</h4>
+                        <p>Get personalized watering and care schedules</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="material-icons">eco</span>
+                        <h4>Plant Library</h4>
+                        <p>Access comprehensive plant care guides</p>
+                    </div>  
+                </div>
+            </div>
+        </main>
+
+        <!-- Track Waste Screen -->
+        <main id="track-waste-screen" class="screen">
+            <header class="app-header">
+                <button class="back-btn" data-screen="dashboard-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Track Waste</h2>
+                <span class="material-icons">camera_alt</span>
+            </header>
+            <div class="content">
+                <div class="camera-upload">
+                    <div class="camera-icon-bg">
+                        <span class="material-icons camera-icon">photo_camera</span>
+                    </div>
+                    <p>What you logging today?</p>
+                </div>
+                <div class="log-options">
+                    <button class="log-btn">Photo Upload</button>
+                    <button class="log-btn">Voice Note</button>
+                    <button class="log-btn">Manual Entry</button>
+                </div>
+                <div class="ai-classification">
+                    <img src="organic.jpg" alt="Organic waste on a cutting board">
+                    <div class="ai-result">
+                        <p><strong>AI Classified:</strong> Organic Waste! Compostable</p>
+                    </div>
+                </div>
+                <button class="primary-btn">Get Composting Guide</button>
+            </div>
+        </main>
+
+        <!-- Analytics Screen -->
+        <main id="analytics-screen" class="screen">
+            <header class="app-header">
+                <button class="back-btn" data-screen="dashboard-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Waste Analytics</h2>
+                <span class="material-icons">share</span>
+            </header>
+            <div class="content">
+                <div class="analytics-chart">
+                    <h3>Weekly Waste Breakdown</h3>
+                    <div class="chart-placeholder">
+                        <div class="chart-bar" style="height: 60%"></div>
+                        <div class="chart-bar" style="height: 80%"></div>
+                        <div class="chart-bar" style="height: 45%"></div>
+                        <div class="chart-bar" style="height: 90%"></div>
+                        <div class="chart-bar" style="height: 70%"></div>
+                        <div class="chart-bar" style="height: 85%"></div>
+                        <div class="chart-bar" style="height: 55%"></div>
+                    </div>
+                </div>
+                <div class="analytics-insights">
+                    <h3>Insights</h3>
+                    <div class="insight-item">
+                        <span class="material-icons">trending_up</span>
+                        <p>Your composting rate increased by 15% this week!</p>
+                    </div>
+                    <div class="insight-item">
+                        <span class="material-icons">eco</span>
+                        <p>You've diverted 12kg of waste from landfills</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Rewards Screen -->
+        <main id="rewards-screen" class="screen">
+            <header class="app-header">
+                <button class="back-btn" data-screen="dashboard-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Rewards</h2>
+                <span class="material-icons">account_balance_wallet</span>
+            </header>
+            <div class="content">
+                <div class="rewards-summary">
+                    <div class="points-display">
+                        <span class="points-number">1,250</span>
+                        <span class="points-label">Points</span>
+                    </div>
+                    <p>Keep composting to earn more rewards!</p>
+                </div>
+                <div class="rewards-list">
+                    <h3>Available Rewards</h3>
+                    <div class="reward-item">
+                        <span class="material-icons">local_offer</span>
+                        <div class="reward-info">
+                            <h4>Compost Bin Discount</h4>
+                            <p>500 points • 20% off</p>
+                        </div>
+                        <button class="reward-btn">Redeem</button>
+                    </div>
+                    <div class="reward-item">
+                        <span class="material-icons">eco</span>
+                        <div class="reward-info">
+                            <h4>Seed Packets</h4>
+                            <p>300 points • Free shipping</p>
+                        </div>
+                        <button class="reward-btn">Redeem</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <main id="screen-1" class="screen">
+            <header class="app-header">
+                <button class="back-btn" data-screen="dashboard-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>GreenLoop & Architecture</h2>
+                <span class="material-icons">shopping_cart</span>
+            </header>
+            <div class="content">
+                <div class="camera-upload">
+                    <div class="camera-icon-bg">
+                        <span class="material-icons camera-icon">photo_camera</span>
+                    </div>
+                    <p>What you logging today?</p>
+                </div>
+                <div class="log-options">
+                    <button class="log-btn">Photo Upload</button>
+                    <button class="log-btn">Voice Note</button>
+                    <button class="log-btn">Manual Entry</button>
+                </div>
+                <div class="ai-classification">
+                    <img src="organic.jpg" alt="Organic waste on a cutting board">
+                    <div class="ai-result">
+                        <p><strong>AI Classified:</strong> Organic Waste! Compostable</p>
+                    </div>
+                </div>
+                <button class="primary-btn">Get Composting Guide</button>
+            </div>
+        </main>
+
+        <main id="screen-2" class="screen">
+            <header class="app-header">
+                <button class="back-btn" data-screen="dashboard-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Compost Advice</h2>
+                <span class="material-icons">shopping_cart</span>
+            </header>
+             <div class="content">
+                <div class="card">
+                    <h3>My Compost Advice</h3>
+                    <p class="ready-text">Ready in 15 Days</p>
+                </div>
+                <div class="card seasonal-card">
+                     <div class="seasonal-text">
+                        <h4>This Season</h4>
+                        <p>Tomatoes & Basil</p>
+                     </div>
+                     <img src="pumpkin.jpg" alt="Woman holding a pumpkin">
+                </div>
+                <a href="#" class="view-calendar">View Planting Calendar</a>
+                <div class="community-feed">
+                    <h3>Community Feed</h3>
+                    <div class="feed-post">
+                        <p><strong>Akku.</strong> shared: <br>"My first harvest thanks to turning GreenLoop!"</p>
+                        <img src="farmer.jpg.webp" alt="Vegetable harvest">
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <main id="screen-3" class="screen">
+             <header class="app-header">
+                <button class="back-btn" data-screen="dashboard-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Community</h2>
+                <span class="material-icons">shopping_cart</span>
+            </header>
+             <div class="content">
+                <div class="card workshop-card">
+                     <span class="material-icons community-icon">groups</span>
+                     <p><strong>Local Workshop:</strong><br>"DIY Composting Basics" - Oct 01st 2025</p>
+                </div>
+                <div class="q-and-a">
+                    <h3>Q & Forum</h3>
+                    <div class="card qa-card">
+                        <img src="images.jpg" class="avatar" alt="User avatar">
+                        <div class="qa-text">
+                            <p>User asked: "Tomato leaves turning yellow?"</p>
+                        </div>
+                        <div class="qa-icons">
+                             <span class="material-icons">favorite_border</span>
+                             <span class="material-icons">chat_bubble_outline</span>
+                        </div>
+                    </div>
+                    <div class="card qa-card">
+                        <img src="images.jpg" class="avatar" alt="User avatar">
+                        <div class="qa-text">
+                            <p>User asked: "How often should I water basil seedlings?"</p>
+                        </div>
+                        <div class="qa-icons">
+                             <span class="material-icons">favorite_border</span>
+                             <span class="material-icons">chat_bubble_outline</span>
+                        </div>
+                    </div>
+                    <div class="card qa-card">
+                        <img src="images.jpg" class="avatar" alt="User avatar">
+                        <div class="qa-text">
+                            <p>User asked: "Best compost ratio for greens vs browns?"</p>
+                        </div>
+                        <div class="qa-icons">
+                             <span class="material-icons">favorite_border</span>
+                             <span class="material-icons">chat_bubble_outline</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-wall">
+                    <h3>Social Wall</h3>
+                    <div class="image-grid">
+                        <img src="images.jpeg" alt="Seedlings">
+                        <img src="la.jpeg" alt="Lettuce patch">
+                        <img src="Unknown.jpeg" alt="Compost pile">
+                        <img src="Carrots.jpeg" alt="Carrots">
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <main id="screen-4" class="screen">
+            <header class="app-header">
+                <button class="back-btn" data-screen="dashboard-screen">
+                    <span class="material-icons">arrow_back</span>
+                </button>
+                <h2>Planting Calendar</h2>
+                <span class="material-icons">event</span>
+            </header>
+            <div class="content">
+                <div class="card calendar-card">
+                    <div class="calendar-header">
+                        <span class="calendar-month">October</span>
+                        <a href="#" class="calendar-back">Back</a>
+                    </div>
+                    <div class="calendar-grid">
+                        <div class="calendar-cell sow">Sow: Lettuce</div>
+                        <div class="calendar-cell transplant">Transplant: Kale</div>
+                        <div class="calendar-cell harvest">Harvest: Tomatoes</div>
+                    </div>
+                </div>
+
+                <div class="card weather-card">
+                    <div class="weather-header">
+                        <h3>Weather & Climate</h3>
+                        <span class="material-icons weather-icon">partly_cloudy_day</span>
+                    </div>
+                    <div class="weather-grid">
+                        <div class="weather-item">
+                            <span class="label">Today</span>
+                            <span class="value">22°C, Partly Cloudy</span>
+                        </div>
+                        <div class="weather-item">
+                            <span class="label">Rain Probability</span>
+                            <span class="value">30%</span>
+                        </div>
+                        <div class="weather-item">
+                            <span class="label">Humidity</span>
+                            <span class="value">58%</span>
+                        </div>
+                        <div class="weather-item">
+                            <span class="label">Wind</span>
+                            <span class="value">12 km/h</span>
+                        </div>
+                    </div>
+                    <div class="climate-line">
+                        <span class="climate-badge">Climate: Temperate (USDA 8b)</span>
+                        <span class="climate-tip">Tip: Ideal for cool-season sowing</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <nav class="bottom-nav">
+            <button class="nav-btn active" data-screen="screen-1">
+                <span class="material-icons">home</span>
+                <span class="nav-text">Select Home</span>
+            </button>
+            <button class="nav-btn" data-screen="screen-2">
+                <span class="material-icons">info</span>
+                <span class="nav-text">Reminders</span>
+            </button>
+            <button class="nav-btn" data-screen="screen-3">
+                <span class="material-icons">person</span>
+                <span class="nav-text">Release</span>
+            </button>
+        </nav>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
